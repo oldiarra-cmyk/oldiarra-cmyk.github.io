@@ -1,0 +1,253 @@
+/* =========================================================
+   General Reset and Base Styles
+   Ensures consistent padding, margin, box-sizing across browsers
+========================================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif; /* Clean, readable font */
+    font-size: 16px; /* Base font size */
+    line-height: 1.6; /* Space between lines for readability */
+    color: #F5F5F5; /* Light text color for readability on dark background */
+    background-color: #111111; /* Black background for professional look */
+    padding: 0;
+    margin: 0;
+}
+
+/* =========================================================
+   Links
+========================================================= */
+a {
+    color: #E3B23C; /* Gold for links to match color theme */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* =========================================================
+   Navigation Bar
+   Consistent across all pages
+========================================================= */
+nav {
+    background-color: #222222; /* Dark gray for navbar */
+    padding: 15px 30px;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px; /* Space between nav items */
+}
+
+nav ul li a {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #E3B23C; /* Gold text */
+    transition: color 0.3s;
+}
+
+nav ul li a.active {
+    text-decoration: underline; /* Highlights current page */
+}
+
+nav ul li a:hover {
+    color: #FFD966; /* Slightly brighter gold on hover */
+}
+
+/* =========================================================
+   Page Headers
+========================================================= */
+.page-header {
+    text-align: center;
+    padding: 60px 20px 40px 20px; /* Top/bottom padding for whitespace */
+}
+
+.page-header h1 {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+    color: #E3B23C; /* Gold title */
+}
+
+.page-header p {
+    max-width: 750px; /* Limits line length to 40-80 chars */
+    margin: 0 auto;
+    font-size: 1.2em;
+    color: #F5F5F5; /* Light text */
+}
+
+/* =========================================================
+   Hero Section (Index Page)
+========================================================= */
+.hero {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #1A1A1A; /* Slightly lighter black for hero section */
+}
+
+/* =========================================================
+   Sections (About, Features, Projects, Impact, Contact)
+========================================================= */
+section {
+    padding: 50px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+section h2 {
+    font-size: 2em;
+    color: #E3B23C;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+section p, section li {
+    font-size: 1.1em;
+    color: #F5F5F5;
+    margin-bottom: 15px;
+}
+
+/* Lists */
+ul {
+    margin-top: 15px;
+    margin-left: 20px;
+}
+
+/* =========================================================
+   Projects Section (Cards)
+========================================================= */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.project-card {
+    background-color: #222222;
+    border: 1px solid #E3B23C; /* Gold border for cards */
+    padding: 20px;
+    border-radius: 10px; /* Rounded corners */
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 5px 15px rgba(227, 178, 60, 0.5);
+}
+
+.project-card h2 {
+    margin-bottom: 15px;
+}
+
+.project-card ul {
+    list-style: disc inside;
+}
+
+/* =========================================================
+   Contact Form Styles
+========================================================= */
+.contact-container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px; /* Spacing between form and info */
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid #E3B23C; /* Gold border */
+    background-color: #1A1A1A; /* Dark input background */
+    color: #F5F5F5;
+    font-size: 1em;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    background-color: #E3B23C; /* Gold button */
+    color: #111111;
+    border: none;
+    padding: 12px 20px;
+    font-size: 1.1em;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #FFD966; /* Brighter gold on hover */
+}
+
+/* =========================================================
+   Call-to-Action Button
+========================================================= */
+.cta-button {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #E3B23C;
+    color: #111111;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #FFD966;
+}
+
+/* =========================================================
+   Footer
+========================================================= */
+footer {
+    background-color: #222222;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin-bottom: 15px;
+    color: #F5F5F5;
+}
+
+footer a {
+    color: #E3B23C;
+    font-size: 0.95em;
+}
+
+/* =========================================================
+   Responsive Adjustments
+========================================================= */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    .page-header h1 {
+        font-size: 2em;
+    }
+}
